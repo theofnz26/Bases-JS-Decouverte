@@ -10,40 +10,25 @@ var joeInfo = {
 };
 // ! Ne faites pas de modification au dessus de cette ligne !
 
-// 1. Afficher le nombre de voitures de Joe
-console.log(joeInfo.cars.length); // 2
 
-// 2. Changer le nombre de salles de bains et afficher
-joeInfo.bathrooms = 1;
-console.log(joeInfo.bathrooms); // 1
-
-// 3. Joe acquiert un garage : mettre à jour et afficher
-joeInfo.garage = true;
-console.log(joeInfo.garage); // true
-
-// On crée un objet vide pour représenter notre équipe
+console.log(joeInfo.cars.length);// 1. Afficher le nombre de voitures de Joe // 2
+joeInfo.bathrooms = 1;           // 2. Changer le nombre de salles de bains et afficher
+console.log(joeInfo.bathrooms);  // 1
 
 
-// Je crée un objet vide : c'est ma boîte où je vais ranger les infos de mon équipe.
-let team = {};
+joeInfo.garage = true;            // 3. Joe acquiert un garage : mettre à jour et afficher
+console.log(joeInfo.garage);      // true
 
-// J'ajoute une propriété players : un tableau vide pour stocker mes joueurs.
-team.players = [];
+// je crée un objet vide pour représenter notre équipe
 
-// J'ajoute une propriété games : un tableau vide pour stocker mes matchs.
-team.games = [];
+let team = {};// Je crée un objet vide : c'est ma boîte où je vais ranger les infos de mon équipe.
+team.players = [];// J'ajoute une propriété players : un tableau vide pour stocker mes joueurs.
+team.games = [];// J'ajoute une propriété games : un tableau vide pour stocker mes matchs.
 
-// J'ajoute un premier joueur dans la liste.
-team.players.push({ firstName: "Pablo", lastName: "Sanchez", age: 11 });
-
-// J'ajoute un deuxième joueur dans la liste.
-team.players.push({ firstName: "Marie", lastName: "Dupont", age: 14 });
-
-// J'ajoute un premier match joué.
-team.games.push({ opponent: "Broncos", teamPoints: 42, opponentPoints: 27 });
-
-// J'ajoute un deuxième match.
-team.games.push({ opponent: "Lions", teamPoints: 35, opponentPoints: 40 });
+team.players.push({ firstName: "Pablo", lastName: "Sanchez", age: 11 });// J'ajoute un premier joueur dans la liste.
+team.players.push({ firstName: "Marie", lastName: "Dupont", age: 14 });// J'ajoute un deuxième joueur dans la liste.
+team.games.push({ opponent: "Broncos", teamPoints: 42, opponentPoints: 27 });// J'ajoute un premier match joué.
+team.games.push({ opponent: "Lions", teamPoints: 35, opponentPoints: 40 });// J'ajoute un deuxième match.
 
 // Je crée une méthode addPlayer pour ajouter un joueur facilement.
 team.addPlayer = function (firstName, lastName, age) {
@@ -58,13 +43,13 @@ team.addGame = function (opponent, teamPoints, opponentPoints) {
 // Je teste ma méthode en ajoutant Lucas.
 team.addPlayer("Lucas", "Martin", 16);
 
-// J'ajoute Anna aussi.
+// J'ajoute Anna 
 team.addPlayer("Anna", "Moreau", 13);
 
-// J'ajoute un match contre les Tigers.
+// J'ajoute un match
 team.addGame("Tigers", 50, 45);
 
-// J'ajoute un match contre les Sharks.
+// J'ajoute un match
 team.addGame("Sharks", 38, 30);
 
 // Je crée une variable pour additionner tous les points de mon équipe.

@@ -34,6 +34,5 @@ for (let i = 0; i < input.length; i++) {
   }
 
 }
-
 // On colle toutes les voyelles en une seule chaîne, puis on met en majuscules
 console.log(resultArray.join("").toUpperCase());//.toUpperCase C’est une fonction JavaScript qui transforme toutes les lettres d’un texte en majuscule.

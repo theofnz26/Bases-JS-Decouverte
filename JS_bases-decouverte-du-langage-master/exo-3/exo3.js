@@ -14,7 +14,7 @@ function getPlayerChoice(playerInput) {
         choice === "épée" ||
         choice === "baguette" ||
         choice === "bouclier" ||
-        choice === "dragon" // <- CHEAT CODE ajouté ici
+        choice === "dragon" // <- CHEAT CODE
     ) {
         // Si oui, on retourne la valeur correcte
         return choice;
@@ -37,7 +37,7 @@ function getComputerChoice() {
 
 function determineWinner(playerChoice, computerChoice) {
 
-    // --- CHEAT CODE ---
+   
     // Si le joueur tape "dragon", il gagne automatiquement
     if (playerChoice === "dragon") {
         return "player";
@@ -123,5 +123,5 @@ function playGame() {
     }
 }
 
-// --------- LANCEMENT DU JEU ---------
-playGame(); // <-- Nécessaire pour que quelque chose s'affiche dans la console
+
+playGame(); // pour que quelque chose s'affiche dans la console
