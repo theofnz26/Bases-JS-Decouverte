@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+</head>
+
+<body>
+
+    <h1>Exercice 0</h1>
+
+    <script type="text/javascript">
+
+        /* Section 1 */
+
+        var name = "Joe"; // variable de type chaîne de caractères (string)
+        var city = 'London';// variable de type chaîne de caractères (string)
+        var age = 32;// variable de type nombre (number)
+        var isRed = true;//variable en boolean
+        var isOld = age > 80; // variable booléenne : résultat de la comparaison (true ou false)
+
+        var previousJobs = ['lawyer', 'developper', 'Professionnal climber'];//tableau de caractères
+
+        function info(height, weight) {        // fonction avec 2 paramètres (height et weight)
+            if (height > 180) {                // condition : si height est supérieur à 180
+                console.log('Vous êtes grand');
+            }
+            if (weight < 0) {                   // condition : si weight est inférieur à 0
+                console.log('oups, there is a problem');
+            } else if (weight < 15) {          // sinon si weight est inférieur à 15
+                console.log('Are you that slim ?')
+            } else {                           //sinon (toutes les autres valeurs)
+                console.log('Good !')
+            }
+        }
+
+        info(165, 45); // appel de la fonction info() avec des valeurs directement écrites (littérales) 
+
+        var myHeight = 175; //variable chiffre
+        var myWeight = 86;
+
+        info(myHeight, myWeight);           // appel de la fonction info() avec des variables
+
+        info(myHeight + 15, myWeight - 100);    // appel de la fonction avec des expressions mathématiques en paramètres
+
+        function toUpper(variable) {  // fonction qui prend un paramètre et renvoie sa version en majuscules
+            return variable.toUpperCase();  // renvoie la chaîne convertie en majuscules
+        }
+
+        var upperName = toUpper(name);  // variable qui récupère le résultat de la fonction toUpper()
+
+        for (i = 0; i < 3; i = i + 1) { //boucle en for : répète 3 fois en incrémentant i
+            console.log(previousJobs[i]);   // affiche l'élément du tableau à l'indice i
+        }
+
+        /* Section 2: */
+        console.log(city)
+        // afficher la ville dans laquele Joe vit.
+        console.log("c'est", isRed, "joe est roux")
+        // afficher si Joe est roux ou pas.
+
+        /* Section 3 */
+
+        console.log(myVariable);
+
+    </script>
+
+</body>
+
+</html>
